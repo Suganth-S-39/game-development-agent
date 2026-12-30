@@ -22,6 +22,3 @@ This is an instruction-based agent skill, not a standalone autonomous runtime, e
 
 Submit changes with a reproducible task, engine/version, expected behavior, and verification evidence. Avoid unsupported feature claims and proprietary assets.
 
-## License
-
-A license has not yet been selected. Obtain the author's approval before distributing under an open-source license.
